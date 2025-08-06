@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+anthropic
+chromadb
+python-dotenv
+jinja2
